@@ -1,0 +1,149 @@
+{
+  "book_title": "Household monthly book",
+  "people": {
+    "Alex": {
+      "income_merchants": [
+        "Acme Corp"
+      ]
+    },
+    "Sam": {
+      "income_merchants": [
+        "Globex"
+      ]
+    }
+  },
+  "income_basis": "actual_month",
+  "bonus_threshold_x_median": 1.6,
+  "living": [
+    "Mortgage",
+    "Rent",
+    "Home Improvement",
+    "Garbage",
+    "Water",
+    "Gas & Electric",
+    "Internet & Cable",
+    "Phone",
+    "Cleaning",
+    "Groceries",
+    "Auto Payment",
+    "Gas",
+    "Auto Maintenance",
+    "Parking & Tolls",
+    "Public Transit",
+    "Insurance",
+    "Child Care",
+    "Child Activities",
+    "Children Clothing",
+    "Children clothing",
+    "Education",
+    "Student Loans",
+    "Medical",
+    "Dentist",
+    "Loan Repayment",
+    "Financial Fees",
+    "Taxes",
+    "Financial & Legal Services"
+  ],
+  "lifestyle": [
+    "Travel & Vacation",
+    "Restaurants & Bars",
+    "Takeout",
+    "Coffee Shops",
+    "Wine subscription ",
+    "Shopping",
+    "Clothing",
+    "Furniture & Housewares",
+    "Electronics",
+    "Entertainment & Recreation",
+    "Personal",
+    "Fitness",
+    "Pets",
+    "Fun Money",
+    "Gifts",
+    "Charity",
+    "Family Support - Parents Travel",
+    "Taxi & Ride Shares",
+    "Cash & ATM",
+    "Miscellaneous",
+    "Uncategorized",
+    "Check",
+    "COSTCO"
+  ],
+  "fixed_bills": [
+    "Mortgage",
+    "Auto Payment",
+    "Student Loans",
+    "Insurance"
+  ],
+  "autodebit_bills": [
+    "Mortgage"
+  ],
+  "autodebit_payer": {
+    "Mortgage": "Alex"
+  },
+  "paused_bills": {},
+  "payer_accounts": {
+    "Alex": [
+      "Checking (...1111)"
+    ],
+    "Sam": [
+      "Checking (...2222)"
+    ]
+  },
+  "deposit_accounts": {
+    "Alex": [
+      "Checking (...1111)"
+    ],
+    "Sam": [
+      "Checking (...2222)",
+      "Savings (...3333)"
+    ]
+  },
+  "card_payer": {
+    "Card A (...4444)": "Alex",
+    "Card B (...5555)": "Sam"
+  },
+  "person_names": {
+    "Alex": [
+      "Alex Example"
+    ],
+    "Sam": [
+      "Sam Example"
+    ]
+  },
+  "not_working": [],
+  "not_working_since": {},
+  "ended_employers": {},
+  "unemployment": {
+    "Sam": {
+      "amount": 1500,
+      "merchant": "State Unemployment"
+    }
+  },
+  "lump_sums": [],
+  "equity": {
+    "Alex": {
+      "vest_months": [
+        2,
+        5,
+        8,
+        11
+      ],
+      "vests": {
+        "2026-02": 10000
+      }
+    }
+  },
+  "retirement_contributions_annual": {
+    "Alex": 30000,
+    "Sam": 25000
+  },
+  "new_job_retirement_annual": {},
+  "invest_goal": 10000000,
+  "ledger_start": "2026-11",
+  "email_to": [
+    "alex@example.com",
+    "sam@example.com"
+  ],
+  "dashboard_url": "https://example.com/your-dashboard"
+}

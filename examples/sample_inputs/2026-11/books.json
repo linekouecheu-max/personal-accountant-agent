@@ -1,0 +1,632 @@
+{
+ "summary": [
+  {
+   "month": "2026-11",
+   "income": 18600,
+   "spend": 14852,
+   "living": 9611,
+   "lifestyle": 5240,
+   "net": 3748,
+   "net_worth": 1348516,
+   "nw_change_month": 9254,
+   "nw_change_year": 177108,
+   "lifestyle_t12_mo": 4531,
+   "lifestyle_p12_mo": 3667,
+   "lifestyle_change_pct": 23.6,
+   "living_t12_mo": 9585,
+   "living_p12_mo": 9716,
+   "lifestyle_pct_income": 21.9,
+   "share_alex": 70.8,
+   "share_sam": 29.2
+  }
+ ],
+ "split": [
+  {
+   "bucket": "Living",
+   "total": 9611,
+   "alex": 6807,
+   "sam": 2805
+  },
+  {
+   "bucket": "Lifestyle",
+   "total": 5240,
+   "alex": 3711,
+   "sam": 1529
+  },
+  {
+   "bucket": "Total",
+   "total": 14852,
+   "alex": 10518,
+   "sam": 4334
+  }
+ ],
+ "income": [
+  {
+   "person": "Alex",
+   "base_t12": 138600,
+   "bonus_t12": 18400,
+   "equity_t12": 0,
+   "k401_t12": 30000,
+   "total_t12": 187000,
+   "month_amount": 11000,
+   "share": 70.8,
+   "base_mo": 11000,
+   "bonus_mo": 0,
+   "equity_mo": 10000,
+   "equity_note": "estimated from the 2026-02 vest",
+   "k401_mo": 2500,
+   "other_mo": 0,
+   "other_label": "",
+   "status": "working",
+   "total_mo": 23500
+  },
+  {
+   "person": "Sam",
+   "base_t12": 91200,
+   "bonus_t12": 0,
+   "equity_t12": 0,
+   "k401_t12": 25000,
+   "total_t12": 116200,
+   "month_amount": 7600,
+   "share": 29.2,
+   "base_mo": 7600,
+   "bonus_mo": 0,
+   "equity_mo": 0,
+   "equity_note": "",
+   "k401_mo": 2083,
+   "other_mo": 0,
+   "other_label": "",
+   "status": "working",
+   "total_mo": 9683
+  }
+ ],
+ "pending": [],
+ "flags": [
+  {
+   "severity": "warn",
+   "title": "Lifestyle spending is up 24% on the year before",
+   "detail": "$4,531/mo over the last 12 months vs $3,667/mo the 12 before. Biggest movers: Travel & Vacation (+$278/mo), Shopping (+$168/mo), Restaurants & Bars (+$122/mo)."
+  },
+  {
+   "severity": "info",
+   "title": "Alex's RSU vest estimated at $10,000",
+   "detail": "Vests aren't visible in Monarch. Share Alex's payslip for this month's vest and Claude will use the real number."
+  },
+  {
+   "severity": "info",
+   "title": "Clothing ran $1,941 in November",
+   "detail": "About 5.0x its usual $390/mo."
+  }
+ ],
+ "creep": [
+  {
+   "category": "Travel & Vacation",
+   "prior_avg": 1207,
+   "recent_avg": 1485,
+   "change_abs": 278,
+   "change_pct": 23
+  },
+  {
+   "category": "Shopping",
+   "prior_avg": 479,
+   "recent_avg": 646,
+   "change_abs": 168,
+   "change_pct": 35
+  },
+  {
+   "category": "Restaurants & Bars",
+   "prior_avg": 615,
+   "recent_avg": 737,
+   "change_abs": 122,
+   "change_pct": 20
+  },
+  {
+   "category": "Clothing",
+   "prior_avg": 419,
+   "recent_avg": 520,
+   "change_abs": 101,
+   "change_pct": 24
+  }
+ ],
+ "spikes": [
+  {
+   "month": "2026-12",
+   "category": "Travel & Vacation",
+   "last_year": 5257,
+   "typical": 1176,
+   "note": "Seaside Resort $3,600"
+  },
+  {
+   "month": "2027-01",
+   "category": "Electronics",
+   "last_year": 2514,
+   "typical": 215,
+   "note": "Gadget Store $2,300"
+  },
+  {
+   "month": "2027-01",
+   "category": "Auto Maintenance",
+   "last_year": 1948,
+   "typical": 144,
+   "note": "Corner Garage $1,800"
+  },
+  {
+   "month": "2027-02",
+   "category": "Education",
+   "last_year": 3736,
+   "typical": 347,
+   "note": "Tutoring Center $3,400"
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2024-12",
+   "living": 9159,
+   "lifestyle": 6540,
+   "income": null
+  },
+  {
+   "month": "2025-01",
+   "living": 11385,
+   "lifestyle": 5646,
+   "income": null
+  },
+  {
+   "month": "2025-02",
+   "living": 12874,
+   "lifestyle": 2627,
+   "income": null
+  },
+  {
+   "month": "2025-03",
+   "living": 9160,
+   "lifestyle": 3052,
+   "income": null
+  },
+  {
+   "month": "2025-04",
+   "living": 8675,
+   "lifestyle": 2578,
+   "income": null
+  },
+  {
+   "month": "2025-05",
+   "living": 9046,
+   "lifestyle": 3098,
+   "income": null
+  },
+  {
+   "month": "2025-06",
+   "living": 9341,
+   "lifestyle": 3175,
+   "income": null
+  },
+  {
+   "month": "2025-07",
+   "living": 9399,
+   "lifestyle": 3414,
+   "income": null
+  },
+  {
+   "month": "2025-08",
+   "living": 9557,
+   "lifestyle": 3422,
+   "income": null
+  },
+  {
+   "month": "2025-09",
+   "living": 9133,
+   "lifestyle": 2972,
+   "income": null
+  },
+  {
+   "month": "2025-10",
+   "living": 9084,
+   "lifestyle": 3082,
+   "income": null
+  },
+  {
+   "month": "2025-11",
+   "living": 9782,
+   "lifestyle": 4393,
+   "income": null
+  },
+  {
+   "month": "2025-12",
+   "living": 9326,
+   "lifestyle": 8074,
+   "income": 18600
+  },
+  {
+   "month": "2026-01",
+   "living": 10989,
+   "lifestyle": 6593,
+   "income": 18600
+  },
+  {
+   "month": "2026-02",
+   "living": 12301,
+   "lifestyle": 3652,
+   "income": 18600
+  },
+  {
+   "month": "2026-03",
+   "living": 8614,
+   "lifestyle": 3838,
+   "income": 43600
+  },
+  {
+   "month": "2026-04",
+   "living": 9179,
+   "lifestyle": 3742,
+   "income": 18600
+  },
+  {
+   "month": "2026-05",
+   "living": 8883,
+   "lifestyle": 3561,
+   "income": 18600
+  },
+  {
+   "month": "2026-06",
+   "living": 9753,
+   "lifestyle": 4024,
+   "income": 18600
+  },
+  {
+   "month": "2026-07",
+   "living": 9065,
+   "lifestyle": 4009,
+   "income": 18600
+  },
+  {
+   "month": "2026-08",
+   "living": 9015,
+   "lifestyle": 3952,
+   "income": 18600
+  },
+  {
+   "month": "2026-09",
+   "living": 9138,
+   "lifestyle": 4162,
+   "income": 18600
+  },
+  {
+   "month": "2026-10",
+   "living": 9145,
+   "lifestyle": 3526,
+   "income": 18600
+  },
+  {
+   "month": "2026-11",
+   "living": 9611,
+   "lifestyle": 5240,
+   "income": 18600
+  }
+ ],
+ "categories": [
+  {
+   "category": "Mortgage",
+   "bucket": "Living",
+   "month_amount": 4200,
+   "avg12": 4200
+  },
+  {
+   "category": "Clothing",
+   "bucket": "Lifestyle",
+   "month_amount": 1941,
+   "avg12": 520
+  },
+  {
+   "category": "Groceries",
+   "bucket": "Living",
+   "month_amount": 1698,
+   "avg12": 1401
+  },
+  {
+   "category": "Child Care",
+   "bucket": "Living",
+   "month_amount": 1671,
+   "avg12": 1499
+  },
+  {
+   "category": "Travel & Vacation",
+   "bucket": "Lifestyle",
+   "month_amount": 906,
+   "avg12": 1485
+  },
+  {
+   "category": "Shopping",
+   "bucket": "Lifestyle",
+   "month_amount": 792,
+   "avg12": 646
+  },
+  {
+   "category": "Restaurants & Bars",
+   "bucket": "Lifestyle",
+   "month_amount": 625,
+   "avg12": 737
+  },
+  {
+   "category": "Auto Payment",
+   "bucket": "Living",
+   "month_amount": 515,
+   "avg12": 533
+  },
+  {
+   "category": "Insurance",
+   "bucket": "Living",
+   "month_amount": 300,
+   "avg12": 252
+  },
+  {
+   "category": "Child Activities",
+   "bucket": "Living",
+   "month_amount": 279,
+   "avg12": 289
+  },
+  {
+   "category": "Takeout",
+   "bucket": "Lifestyle",
+   "month_amount": 228,
+   "avg12": 194
+  },
+  {
+   "category": "Gas & Electric",
+   "bucket": "Living",
+   "month_amount": 199,
+   "avg12": 186
+  },
+  {
+   "category": "Entertainment & Recreation",
+   "bucket": "Lifestyle",
+   "month_amount": 196,
+   "avg12": 182
+  },
+  {
+   "category": "Education",
+   "bucket": "Living",
+   "month_amount": 178,
+   "avg12": 496
+  },
+  {
+   "category": "Gas",
+   "bucket": "Living",
+   "month_amount": 151,
+   "avg12": 166
+  },
+  {
+   "category": "Medical",
+   "bucket": "Living",
+   "month_amount": 145,
+   "avg12": 140
+  },
+  {
+   "category": "Personal",
+   "bucket": "Lifestyle",
+   "month_amount": 132,
+   "avg12": 154
+  },
+  {
+   "category": "Gifts",
+   "bucket": "Lifestyle",
+   "month_amount": 128,
+   "avg12": 102
+  },
+  {
+   "category": "Electronics",
+   "bucket": "Lifestyle",
+   "month_amount": 115,
+   "avg12": 322
+  },
+  {
+   "category": "Fitness",
+   "bucket": "Lifestyle",
+   "month_amount": 110,
+   "avg12": 111
+  },
+  {
+   "category": "Phone",
+   "bucket": "Living",
+   "month_amount": 107,
+   "avg12": 122
+  },
+  {
+   "category": "Internet & Cable",
+   "bucket": "Living",
+   "month_amount": 96,
+   "avg12": 85
+  },
+  {
+   "category": "Auto Maintenance",
+   "bucket": "Living",
+   "month_amount": 72,
+   "avg12": 217
+  },
+  {
+   "category": "Coffee Shops",
+   "bucket": "Lifestyle",
+   "month_amount": 70,
+   "avg12": 79
+  }
+ ],
+ "settle": [
+  {
+   "month": "2026-11",
+   "living_paid": 9540,
+   "household_paid": 9540,
+   "month_owes": "Alex",
+   "month_owed": "Sam",
+   "month_amount": 555,
+   "settled": -400,
+   "balance_owes": "Alex",
+   "balance_owed": "Sam",
+   "balance": 155
+  }
+ ],
+ "settle_people": [
+  {
+   "person": "Alex",
+   "paid": 6201,
+   "cards": 3339,
+   "direct": 2862,
+   "fair": 6756,
+   "diff": -555,
+   "sent_to_partner": 400
+  },
+  {
+   "person": "Sam",
+   "paid": 3339,
+   "cards": 2385,
+   "direct": 954,
+   "fair": 2784,
+   "diff": 555,
+   "sent_to_partner": 0
+  }
+ ],
+ "goal": [
+  {
+   "target": 10000000,
+   "invested": 1056271,
+   "pct": 10.6,
+   "change_12m": 220575,
+   "growth_12m_pct": 26.4,
+   "years_at_pace": 9.6,
+   "remaining": 8943729
+  }
+ ],
+ "invested": [
+  {
+   "date": "2025-11-01",
+   "invested": 835696
+  },
+  {
+   "date": "2025-12-01",
+   "invested": 857906
+  },
+  {
+   "date": "2026-01-01",
+   "invested": 876154
+  },
+  {
+   "date": "2026-02-01",
+   "invested": 895058
+  },
+  {
+   "date": "2026-03-01",
+   "invested": 914806
+  },
+  {
+   "date": "2026-04-01",
+   "invested": 924749
+  },
+  {
+   "date": "2026-05-01",
+   "invested": 949017
+  },
+  {
+   "date": "2026-06-01",
+   "invested": 963568
+  },
+  {
+   "date": "2026-07-01",
+   "invested": 974309
+  },
+  {
+   "date": "2026-08-01",
+   "invested": 1001035
+  },
+  {
+   "date": "2026-09-01",
+   "invested": 1020799
+  },
+  {
+   "date": "2026-10-01",
+   "invested": 1038536
+  },
+  {
+   "date": "2026-11-01",
+   "invested": 1046861
+  },
+  {
+   "date": "2026-11-30",
+   "invested": 1056271
+  }
+ ],
+ "networth": [
+  {
+   "date": "2025-11-01",
+   "net_worth": 1171408
+  },
+  {
+   "date": "2025-12-01",
+   "net_worth": 1195353
+  },
+  {
+   "date": "2026-01-01",
+   "net_worth": 1211952
+  },
+  {
+   "date": "2026-02-01",
+   "net_worth": 1217879
+  },
+  {
+   "date": "2026-03-01",
+   "net_worth": 1232634
+  },
+  {
+   "date": "2026-04-01",
+   "net_worth": 1251864
+  },
+  {
+   "date": "2026-05-01",
+   "net_worth": 1257975
+  },
+  {
+   "date": "2026-06-01",
+   "net_worth": 1265890
+  },
+  {
+   "date": "2026-07-01",
+   "net_worth": 1278784
+  },
+  {
+   "date": "2026-08-01",
+   "net_worth": 1300911
+  },
+  {
+   "date": "2026-09-01",
+   "net_worth": 1312207
+  },
+  {
+   "date": "2026-10-01",
+   "net_worth": 1324561
+  },
+  {
+   "date": "2026-11-01",
+   "net_worth": 1339262
+  },
+  {
+   "date": "2026-11-30",
+   "net_worth": 1348516
+  }
+ ],
+ "meta": [
+  {
+   "label": "books.py",
+   "value": "\"\"\"Personal accountant agent - the deterministic core. Turns Monarch Money pulls into report data + an email.\n\nUsage: python3 books.py <inputs_dir> <YYYY-MM report month> [config.json]\n  config defaults to config.json next to this script; ledger.json and employment.json (running state)\n  are kept next to whichever config is used.\nInputs (all from Monarch MCP):\n  cashflow_category.json  GetCashFlow month x category, >= 25 months ending at report month (the `data` array)\n  income_merchant.json    GetCashFlow month x merchant, category_type=income, 12 months (the `data` array)\n  networth.json           GetNetWorthHistory monthly snapshots, 13 months (the `snapshots` array)\n  big_txns.json           largest non-transfer debits in the 3 months after the report month, one year earlier\nWrites <inputs_dir>/books.json and <inputs_dir>/email.html, prints a summary.\n\"\"\"\nimport json, sys, os, statistics as st, collections, html\n\nHERE = os.path.dirname(os.path.abspath(__file__))\nCFG_PATH = os.path.abspath(sys.argv[3]) if len(sys.argv) > 3 else os.path.join(HERE, \"config.json\")\nSTATE = os.path.dirname(CFG_PATH)\ncfg = json.load(open(CFG_PATH))\nd_in, month = sys.argv[1], sys.argv[2]\nload = lambda n: json.load(open(os.path.join(d_in, n)))\ncf, inc, nw = load(\"cashflow_category.json\"), load(\"income_merchant.json\"), load(\"networth.json\")\nbig = load(\"big_txns.json\") if os.path.exists(os.path.join(d_in, \"big_txns.json\")) else []\n\ndef add_months(m, k):\n    y, mo = int(m[:4]), int(m[5:7]) - 1 + k\n    return f\"{y + mo // 12:04d}-{mo % 12 + 1:02d}\"\n\npiv = collections.defaultdict(lambda: collections.defaultdict(float))\nfor r in cf:\n    piv[r[\"entity_name\"]][r[\"month\"][:7]] += r[\"amount\"]\n# Autodebited bills (config \"autodebit_bills\"): Monarch sometimes files the debit as a Transfer.\n# A month with no posted payment gets the previous paid month's amount, so the books don't miss it.\nimputed = collections.defaultdict(list)\nfor c in cfg.get(\"autodebit_bills\", []):\n    if c not in piv:\n        continue\n    last = None\n    for m in sorted({r[\"month\"][:7] for r in cf}):\n        v = -piv[c][m]\n        if last and v < 0.3 * last:\n            piv[c][m] -= last - v\n            imputed[m].append({\"category\": c, \"amount\": round(last - v)})\n        elif v > 0:\n            last = v\nLIV, LIF = cfg[\"living\"], cfg[\"lifestyle\"]\nt12 = [add_months(month, -i) for i in range(11, -1, -1)]\np12 = [add_months(month, -i) for i in range(23, 11, -1)]\nspend = lambda cats, m: -sum(piv[c][m] for c in cats if c in piv)\nINCOME_CATS = [\"Paychecks\", \"Other Income\", \"Interest\", \"Business Income\"]\ndef income_all(m):\n    \"\"\"Income = direct deposits from an employer or unemployment (EDD) only. Transfers, refunds,\n    cashback, interest and reimbursements don't count.\"\"\"\n    ok = {x for pc in cfg[\"people\"].values() for x in pc[\"income_merchants\"]}\n    ok |= {u.get(\"merchant\") for u in cfg.get(\"unemployment\", {}).values()}\n    return sum(r[\"amount\"] for r in inc if r[\"month\"][:7] == m and r[\"entity_name\"] in ok)\nexpense_all = lambda m: -sum(v[m] for k, v in piv.items() if k not in INCOME_CATS)\n\n# --- income by person: base / bonus / equity ---\nby_person = {}\nfor p, pc in cfg[\"people\"].items():\n    monthly = collections.defaultdict(float)\n    for r in inc:\n        if r[\"entity_name\"] in pc[\"income_merchants\"]:\n            monthly[r[\"month\"][:7]] += r[\"amount\"]\n    vals = [monthly[m] for m in t12]\n    med = st.median([v for v in vals if v > 0] or [0])\n    cap = cfg[\"bonus_threshold_x_median\"] * med\n    base = sum(min(v, cap) for v in vals)\n    k401 = (cfg.get(\"retirement_contributions_annual\", {}) or {}).get(p) or 0\n    by_person[p] = {\"person\": p, \"base_t12\": round(base), \"bonus_t12\": round(sum(vals) - base),\n                    \"equity_t12\": 0, \"k401_t12\": round(k401), \"total_t12\": round(sum(vals) + k401), \"month_amount\": round(monthly[month]),\n                    \"monthly\": {m: round(monthly[m]) for m in t12}}\ntot = sum(v[\"total_t12\"] for v in by_person.values()) or 1\nfor v in by_person.values():\n    v[\"share\"] = round(v[\"total_t12\"] / tot, 4)\nnames = list(cfg[\"people\"])\n# --- employment state: detect a new job from direct deposits (state kept in employment.json) ---\npre_flags = []\nepath = os.path.join(STATE, \"employment.json\")\nemp = json.load(open(epath)) if os.path.exists(epath) else {}\nfor p in cfg.get(\"not_working\", []):\n    emp.setdefault(p, {\"status\": \"not_working\", \"since\": cfg.get(\"not_working_since\", {}).get(p, month),\n                       \"ended_employers\": cfg.get(\"ended_employers\", {}).get(p, []), \"employer\": None, \"rate_mo\": None})\npays = load(\"paychecks.json\") if os.path.exists(os.path.join(d_in, \"paychecks.json\")) else []\nunemployment_merchants = {v.get(\"merchant\") for d in cfg.get(\"unemployment\", {}).values() for v in [d]}\nfor p, e in emp.items():\n    accts = cfg.get(\"deposit_accounts\", {}).get(p, [])\n    own_names = [n.lower() for n in cfg.get(\"person_names\", {}).get(p, [])]\n    mine = [t for t in pays if t[\"account\"] in accts and t[\"amount\"] > 0 and t[\"date\"][:7] == month\n            and t[\"merchant\"] not in unemployment_merchants and not any(n in t[\"merchant\"].lower() for n in own_names)]\n    payroll = [t for t in mine if t[\"category\"] == \"Paychecks\" and t[\"merchant\"] not in e[\"ended_employers\"]]\n    if e[\"status\"] == \"not_working\" and payroll and month > e[\"since\"]:\n        by_m = collections.Counter()\n        for t in payroll:\n            by_m[t[\"merchant\"]] += t[\"amount\"]\n        employer = by_m.most_common(1)[0][0]\n        first = min(t[\"date\"] for t in payroll if t[\"merchant\"] == employer)\n        e.update({\"status\": \"working\", \"employer\": employer, \"started\": first})\n        pre_flags.append({\"severity\": \"warn\", \"title\": f\"New job detected for {p}: {employer}\",\n                          \"detail\": f\"First direct deposit {first}. {p}'s share now uses this pay instead of unemployment. \"\n                                    f\"Tell Claude {p}'s 401(k) contribution, employer match and bonus so the split includes them.\"})\n    if e[\"status\"] == \"working\" and e.get(\"employer\"):\n        checks = [t[\"amount\"] for t in pays if t[\"account\"] in accts and t[\"merchant\"] == e[\"employer\"] and t[\"date\"][:7] == month]\n        if checks:\n            e[\"rate_mo\"] = round(st.median(checks) * 26 / 12, 2)   # assumes biweekly pay\n        if e[\"employer\"] not in cfg[\"people\"][p][\"income_merchants\"]:\n            cfg[\"people\"][p][\"income_merchants\"].append(e[\"employer\"])\n    if e[\"status\"] == \"not_working\":\n        for t in mine:\n            if t[\"category\"] != \"Paychecks\" and t[\"amount\"] >= 2000:\n                pre_flags.append({\"severity\": \"info\", \"title\": f\"Possible paycheck for {p}: {t['merchant']} ${t['amount']:,.0f}\",\n                                  \"detail\": f\"Deposited {t['date']} into {t['account']}, filed as {t['category']}. If it's pay from a new job, recategorize it as Paychecks in Monarch and next month's split will pick it up.\"})\njson.dump(emp, open(epath, \"w\"), indent=1)\nworking_now = {p: emp.get(p, {}).get(\"status\", \"working\") == \"working\" for p in names}\n\n# Income basis \"actual_month\": take-home that actually arrived this month (pay, bonus, RSU vests,\n# severance, unemployment), plus 401(k) (employee + match) averaged monthly while working.\nby_merchant_month = collections.defaultdict(float)\nfor r in inc:\n    by_merchant_month[(r[\"entity_name\"], r[\"month\"][:7])] += r[\"amount\"]\nif cfg.get(\"income_basis\") in (\"current\", \"actual_month\"):\n    for p in names:\n        v, pc = by_person[p], cfg[\"people\"][p]\n        e = emp.get(p)\n        working = working_now[p]\n        unemp_m = (cfg.get(\"unemployment\", {}).get(p) or {}).get(\"merchant\")\n        lumps = [ls for ls in cfg.get(\"lump_sums\", []) if ls[\"person\"] == p and ls[\"month\"] == month]\n        lump_merchants = {ls.get(\"merchant\") for ls in lumps}\n        employer_pay = sum(by_merchant_month[(m, month)] for m in pc[\"income_merchants\"]\n                           if m != unemp_m and m not in lump_merchants)\n        pos = [x for x in v[\"monthly\"].values() if x > 0]\n        cap = cfg[\"bonus_threshold_x_median\"] * (st.median(pos) if pos else 0)\n        base_mo = min(employer_pay, cap) if cap else employer_pay\n        bonus_mo = max(0, employer_pay - cap) if cap else 0\n        # equity: RSU vests (take-home value) from config; future vest months use the last known vest\n        eq = cfg.get(\"equity\", {}).get(p) or {}\n        equity_mo, equity_note = 0, \"\"\n        if month in eq.get(\"vests\", {}):\n            equity_mo = eq[\"vests\"][month]\n        elif working and int(month[5:]) in eq.get(\"vest_months\", []) and eq.get(\"vests\"):\n            last = sorted(eq[\"vests\"])[-1]\n            equity_mo, equity_note = eq[\"vests\"][last], f\"estimated from the {last} vest\"\n            pre_flags.append({\"severity\": \"info\", \"title\": f\"{p}'s RSU vest estimated at ${equity_mo:,.0f}\",\n                              \"detail\": f\"Vests aren't visible in Monarch. Share {p}'s payslip for this month's vest and Claude will use the real number.\"})\n        k401 = ((cfg.get(\"retirement_contributions_annual\") or {}).get(p) or 0)\n        new_job = bool(e and e.get(\"employer\"))\n        k401_mo = k401 / 12 if working and not new_job else ((cfg.get(\"new_job_retirement_annual\") or {}).get(p) or 0) / 12\n        other = []\n        if unemp_m and by_merchant_month[(unemp_m, month)] > 0:\n            other.append((\"Unemployment\", by_merchant_month[(unemp_m, month)]))\n        for ls in lumps:\n            other.append((ls[\"label\"], ls[\"amount\"]))\n        other_mo = sum(a for _, a in other)\n        v.update({\"base_mo\": round(base_mo), \"bonus_mo\": round(bonus_mo), \"equity_mo\": round(equity_mo),\n                  \"equity_note\": equity_note, \"k401_mo\": round(k401_mo),\n                  \"other_mo\": round(other_mo), \"other_label\": \", \".join(k for k, _ in other) or \"\",\n                  \"status\": (\"working at \" + e[\"employer\"]) if new_job else (\"working\" if working else \"not working\"),\n                  \"total_mo\": round(base_mo + bonus_mo + equity_mo + k401_mo + other_mo)})\n    tot_mo = sum(by_person[p][\"total_mo\"] for p in names) or 1\n    for p in names:\n        by_person[p][\"share\"] = round(by_person[p][\"total_mo\"] / tot_mo, 4)\n\n# --- this month ---\nliv, lif = spend(LIV, month), spend(LIF, month)\nsplit = []\nfor bucket, amt in ((\"Living\", liv), (\"Lifestyle\", lif), (\"Total\", liv + lif)):\n    row = {\"bucket\": bucket, \"total\": round(amt)}\n    for p in names:\n        row[p.lower()] = round(amt * by_person[p][\"share\"])\n    split.append(row)\n\n# --- missing fixed bills ---\nflags = list(pre_flags)\npending = []\nfor c in cfg[\"fixed_bills\"]:\n    pb = cfg.get(\"paused_bills\", {}).get(c)\n    if c in cfg.get(\"autodebit_bills\", []):\n        continue\n    if pb:\n        who = pb.get(\"until_working\") if isinstance(pb, dict) else None\n        if who and working_now.get(who):\n            flags.append({\"severity\": \"info\", \"title\": f\"{c} deferral should end\",\n                          \"detail\": f\"{who} is working again, so {c.lower()} payments will restart. They're expected in the books from now on.\"})\n            if emp.get(who, {}).get(\"started\", \"\")[:7] == month:\n                continue  # first job month: don't call the payment missing yet\n        else:\n            continue\n    hist = [-piv[c][m] for m in t12[:-1] if c in piv]\n    paid = [h for h in hist if h > 50]\n    if len(paid) >= 8 and (-piv[c][month] if c in piv else 0) < 0.3 * st.median(paid):\n        amt = round(st.median(paid))\n        pending.append({\"category\": c, \"typical\": amt})\n        extra = \", \".join(f\"{p} +${amt * by_person[p]['share']:,.0f}\" for p in names)\n        flags.append({\"severity\": \"bad\" if c == \"Mortgage\" else \"warn\", \"title\": f\"No {c.lower()} payment posted in {month}\",\n                      \"detail\": f\"It usually runs about ${amt:,}. Check that it was paid. When it posts, the fair split grows: {extra}.\"})\n\nfor x in imputed.get(month, []):\n    flags.append({\"severity\": \"info\", \"title\": f\"{x['category']} counted as paid (${x['amount']:,})\",\n                  \"detail\": f\"It's an automatic debit, but Monarch filed it as a Transfer in {month}. Recategorize it in Monarch to keep the record clean.\"})\n\nif not any((cfg.get(\"retirement_contributions_annual\") or {}).values()):\n    flags.append({\"severity\": \"warn\", \"title\": \"401(k) contributions aren't in the split yet\",\n                  \"detail\": \"Monarch shows 401(k) balances but not payroll contributions. Add each person's yearly 401(k) amount (own + employer match) to config.json.\"})\n\n# --- lifestyle creep ---\nlif_t12, lif_p12 = sum(spend(LIF, m) for m in t12), sum(spend(LIF, m) for m in p12)\nliv_t12, liv_p12 = sum(spend(LIV, m) for m in t12), sum(spend(LIV, m) for m in p12)\ncreep = []\nfor c in LIF:\n    if c not in piv:\n        continue\n    a, b = sum(-piv[c][m] for m in t12) / 12, sum(-piv[c][m] for m in p12) / 12\n    if a - b >= 100:\n        creep.append({\"category\": c.strip(), \"prior_avg\": round(b), \"recent_avg\": round(a), \"change_abs\": round(a - b),\n                      \"change_pct\": round((a / b - 1) * 100) if b > 50 else None})\ncreep.sort(key=lambda r: -r[\"change_abs\"])\nlif_chg = (lif_t12 / lif_p12 - 1) * 100 if lif_p12 else 0\ninc_t12 = sum(income_all(m) for m in t12)\nif lif_chg > 10:\n    top = \", \".join(f\"{r['category']} (+${r['change_abs']:,}/mo)\" for r in creep[:3])\n    flags.insert(0, {\"severity\": \"warn\", \"title\": f\"Lifestyle spending is up {lif_chg:.0f}% on the year before\",\n                     \"detail\": f\"${lif_t12/12:,.0f}/mo over the last 12 months vs ${lif_p12/12:,.0f}/mo the 12 before. Biggest movers: {top}.\"})\n\n# --- one-off jumps this month ---\nfor c in LIV + LIF:\n    if c not in piv or c in cfg[\"fixed_bills\"]:\n        continue\n    now, avg = -piv[c][month], sum(-piv[c][m] for m in t12[:-1]) / 11\n    if now > 1000 and now > 2 * max(avg, 1):\n        flags.append({\"severity\": \"info\", \"title\": f\"{c.strip()} ran ${now:,.0f} in {month}\",\n                      \"detail\": f\"About {now/max(avg,1):.1f}x its usual ${avg:,.0f}/mo.\"})\n\n# --- new income sources ---\nfor r in inc:\n    if r[\"month\"][:7] == month:\n        seen_before = any(x[\"entity_name\"] == r[\"entity_name\"] and x[\"month\"][:7] < month for x in inc)\n        known = any(r[\"entity_name\"] in pc[\"income_merchants\"] for pc in cfg[\"people\"].values())\n        if not seen_before and not known:\n            flags.append({\"severity\": \"info\", \"title\": f\"New income source: {r['entity_name']}\",\n                          \"detail\": f\"${r['amount']:,.0f} in {month}. If it changes who earns what, the split moves next month.\"})\n\n# --- upcoming spikes: next 3 months, same months last year ---\nspikes = []\nfor k in (1, 2, 3):\n    fut = add_months(month, k)\n    ly = add_months(fut, -12)\n    for c in LIV + LIF:\n        if c not in piv or c in cfg[\"fixed_bills\"]:\n            continue\n        val = -piv[c][ly]\n        typical = sum(-piv[c][m] for m in p12 + t12 if m != ly) / 23\n        if val > 1000 and (val > 1.8 * max(typical, 1) or val - typical > 3000):\n            notes = [t for t in big if t[\"date\"][:7] == ly and t[\"category\"] == c]\n            note = \", \".join(f\"{t['merchant']} ${-t['amount']:,.0f}\" for t in sorted(notes, key=lambda t: t[\"amount\"])[:2])\n            spikes.append({\"month\": fut, \"category\": c.strip(), \"last_year\": round(val), \"typical\": round(typical), \"note\": note})\n    spikes.sort(key=lambda r: (r[\"month\"], -r[\"last_year\"]))\n\n# --- monthly history + categories ---\nmonthly = [{\"month\": m, \"living\": round(spend(LIV, m)), \"lifestyle\": round(spend(LIF, m)), \"income\": round(income_all(m)) if any(r[\"month\"][:7] == m for r in inc) else None}\n           for m in p12 + t12]\nMN = __import__('datetime').date(int(month[:4]), int(month[5:]), 1).strftime('%B')\nfor x in flags:\n    x['title'] = x['title'].replace(f' in {month}', f' in {MN}')\n    x['detail'] = x['detail'].replace(f' in {month}', f' in {MN}')\ncats = sorted(({\"category\": c.strip(), \"bucket\": \"Living\" if c in LIV else \"Lifestyle\", \"month_amount\": round(-piv[c][month]),\n                \"avg12\": round(sum(-piv[c][m] for m in t12) / 12)} for c in LIV + LIF if c in piv and abs(piv[c][month]) >= 1),\n              key=lambda r: -r[\"month_amount\"])\n\nnw_sorted = sorted(nw, key=lambda r: r[\"date\"])\nnw_end = nw_sorted[-1][\"net_worth\"]\nnw_start = next((r[\"net_worth\"] for r in nw_sorted if r[\"date\"][:7] == month), nw_sorted[-2][\"net_worth\"])\nnw_yago = nw_sorted[0][\"net_worth\"]\nsummary = {\"month\": month, \"income\": round(income_all(month)), \"spend\": round(expense_all(month)), \"living\": round(liv),\n           \"lifestyle\": round(lif), \"net\": round(income_all(month) - expense_all(month)), \"net_worth\": round(nw_end),\n           \"nw_change_month\": round(nw_end - nw_start), \"nw_change_year\": round(nw_end - nw_yago),\n           \"lifestyle_t12_mo\": round(lif_t12 / 12), \"lifestyle_p12_mo\": round(lif_p12 / 12), \"lifestyle_change_pct\": round(lif_chg, 1),\n           \"living_t12_mo\": round(liv_t12 / 12), \"living_p12_mo\": round(liv_p12 / 12),\n           \"lifestyle_pct_income\": round(lif_t12 / inc_t12 * 100, 1) if inc_t12 else None,\n           **{f\"share_{p.lower()}\": round(by_person[p][\"share\"] * 100, 1) for p in names}}\nincome_rows = [{k: v for k, v in by_person[p].items() if k != \"monthly\"} for p in names]\nfor r in income_rows:\n    r[\"share\"] = round(r[\"share\"] * 100, 1)\n\n# --- settle-up: Living costs only. Who paid them (by account / card owner) vs fair share; running balance ---\nsettle = None\nif os.path.exists(os.path.join(d_in, \"living_by_account.json\")) and cfg.get(\"payer_accounts\"):\n    lba = load(\"living_by_account.json\")\n    trf = load(\"transfers.json\") if os.path.exists(os.path.join(d_in, \"transfers.json\")) else []\n    owner = {a: p for p, accts in cfg[\"payer_accounts\"].items() for a in accts}\n    owner.update(cfg.get(\"card_payer\", {}))\n    names_of = cfg.get(\"person_names\", {})\n    paid = {p: {\"accounts\": 0.0, \"cards\": 0.0, \"autodebit\": 0.0, \"sent_to_partner\": 0.0} for p in names}\n    unassigned = []\n    for r in lba:\n        amt = -r[\"amount\"]\n        p = owner.get(r[\"entity_name\"])\n        if p is None:\n            if abs(amt) >= 1:\n                unassigned.append(f\"{r['entity_name']} ${amt:,.0f}\")\n            continue\n        paid[p][\"cards\" if r[\"entity_name\"] in cfg.get(\"card_payer\", {}) else \"accounts\"] += amt\n    for x in imputed.get(month, []):\n        payer = cfg.get(\"autodebit_payer\", {}).get(x[\"category\"])\n        if payer and x[\"category\"] in LIV:\n            paid[payer][\"autodebit\"] += x[\"amount\"]\n    auto_amounts = [x[\"amount\"] for x in imputed.get(month, [])]\n    for t in trf:\n        p = cfg[\"payer_accounts\"] and {a: q for q, accts in cfg[\"payer_accounts\"].items() for a in accts}.get(t[\"account\"])\n        if not p or t[\"date\"][:7] != month or t[\"amount\"] >= 0 or t[\"category\"] != \"Transfer\":\n            continue\n        amt = -t[\"amount\"]\n        if any(abs(amt - a) <= 1 for a in auto_amounts):\n            continue\n        partner = [q for q in names if q != p and any(n.lower() in t[\"merchant\"].lower() for n in names_of.get(q, []))]\n        own = any(n.lower() in t[\"merchant\"].lower() for n in names_of.get(p, []))\n        if partner and not own:\n            paid[p][\"sent_to_partner\"] += amt\n    tot_paid = {p: v[\"accounts\"] + v[\"cards\"] + v[\"autodebit\"] for p, v in paid.items()}\n    living_total = sum(tot_paid.values())\n    settle_rows = []\n    for p in names:\n        fair = living_total * by_person[p][\"share\"]\n        settle_rows.append({\"person\": p, \"paid\": round(tot_paid[p]), \"cards\": round(paid[p][\"cards\"]),\n                            \"direct\": round(paid[p][\"accounts\"] + paid[p][\"autodebit\"]), \"fair\": round(fair),\n                            \"diff\": round(tot_paid[p] - fair), \"sent_to_partner\": round(paid[p][\"sent_to_partner\"])})\n    a_, b_ = names[0], names[1]\n    month_diff = settle_rows[0][\"diff\"]  # >0: first person overpaid, second owes\n    settled = settle_rows[1][\"sent_to_partner\"] - settle_rows[0][\"sent_to_partner\"]\n    lpath = os.path.join(STATE, \"ledger.json\")\n    ledger = json.load(open(lpath)) if os.path.exists(lpath) else {}\n    ledger[month] = {\"diff\": month_diff, \"settled\": settled, \"basis\": \"living\"}\n    json.dump(ledger, open(lpath, \"w\"), indent=1, sort_keys=True)\n    bal = sum(v[\"diff\"] - v[\"settled\"] for m, v in ledger.items() if cfg.get(\"ledger_start\", \"0000\") <= m <= month)\n    owes, owed = (b_, a_) if bal > 0 else (a_, b_)\n    settle = {\"month\": month, \"living_paid\": round(living_total), \"household_paid\": round(living_total),\n              \"month_owes\": b_ if month_diff > 0 else a_, \"month_owed\": a_ if month_diff > 0 else b_,\n              \"month_amount\": abs(month_diff), \"settled\": settled,\n              \"balance_owes\": owes, \"balance_owed\": owed, \"balance\": abs(round(bal))}\n    if unassigned:\n        flags.append({\"severity\": \"warn\", \"title\": \"Living costs on an account with no owner\",\n                      \"detail\": \"; \".join(unassigned) + \". Left out of the settle-up. Tell Claude whose it is.\"})\n\n# --- goal: invested assets toward the target ---\ngoal = None\nif os.path.exists(os.path.join(d_in, \"invested.json\")):\n    iv = sorted(load(\"invested.json\"), key=lambda r: r[\"date\"])\n    now_v, yago = iv[-1][\"invested\"], iv[0][\"invested\"]\n    target = cfg.get(\"invest_goal\", 10_000_000)\n    g = (now_v / yago) - 1 if yago else 0\n    import math\n    years = math.log(target / now_v) / math.log(1 + g) if g > 0 and now_v < target else None\n    goal = {\"target\": target, \"invested\": round(now_v), \"pct\": round(now_v / target * 100, 1),\n            \"change_12m\": round(now_v - yago), \"growth_12m_pct\": round(g * 100, 1),\n            \"years_at_pace\": round(years, 1) if years else None, \"remaining\": round(target - now_v)}\n\nout = {\"summary\": [summary], \"split\": split, \"income\": income_rows, \"pending\": pending, \"flags\": flags, \"creep\": creep[:8],\n       \"spikes\": spikes, \"monthly\": monthly, \"categories\": cats,\n       \"settle\": [settle] if settle else [], \"settle_people\": settle_rows if settle else [], \"goal\": [goal] if goal else [],\n       \"invested\": [{\"date\": r[\"date\"], \"invested\": round(r[\"invested\"])} for r in iv] if goal else [],\n       \"networth\": [{\"date\": r[\"date\"], \"net_worth\": round(r[\"net_worth\"])} for r in nw_sorted],\n       \"meta\": [{\"label\": \"books.py\", \"value\": open(os.path.abspath(__file__)).read(), \"type\": \"code\", \"lang\": \"python\"},\n                {\"label\": os.path.basename(CFG_PATH), \"value\": json.dumps(cfg, indent=1), \"type\": \"code\", \"lang\": \"json\"},\n                {\"label\": \"Input\", \"value\": \"Monarch Money: GetCashFlow (month x category, 24 months; month x income merchant, 12 months), GetNetWorthHistory\"}]}\njson.dump(out, open(os.path.join(d_in, \"books.json\"), \"w\"), indent=1)\n\n# --- email ---\nfrom datetime import date\nmname = date(int(month[:4]), int(month[5:]), 1).strftime(\"%B %Y\")\nf = lambda x: f\"${x:,.0f}\"\nsev_color = {\"bad\": \"#b42318\", \"warn\": \"#b54708\", \"info\": \"#475467\"}\ne = html.escape\nrows_split = \"\".join(\n    f\"<tr><td style='padding:6px 8px;border-top:1px solid #eaecf0'>{r['bucket']}</td>\"\n    f\"<td style='padding:6px 8px;border-top:1px solid #eaecf0;text-align:right'>{f(r['total'])}</td>\"\n    + \"\".join(f\"<td style='padding:6px 8px;border-top:1px solid #eaecf0;text-align:right'>{f(r[p.lower()])}</td>\" for p in names)\n    + \"</tr>\" for r in split)\nflag_html = \"\".join(f\"<li style='margin:0 0 8px'><b style='color:{sev_color[x['severity']]}'>{e(x['title'])}.</b> {e(x['detail'])}</li>\" for x in flags[:5])\nspike_html = \"\".join(f\"<li style='margin:0 0 6px'><b>{date(int(s['month'][:4]), int(s['month'][5:]), 1).strftime('%b')}: {e(s['category'])}</b> ran {f(s['last_year'])} last year (usually {f(s['typical'])}/mo){' \u2014 ' + e(s['note']) if s['note'] else ''}</li>\" for s in spikes[:6])\nshare_line = \" / \".join(f\"{p} {summary['share_' + p.lower()]:.0f}%\" for p in names)\nsettle_html = \"\"\nif settle:\n    settle_html = (f\"<div style='border:1px solid #d0d5dd;border-radius:8px;padding:12px 14px;margin:0 0 16px'>\"\n        f\"<div style='font-size:13px;color:#475467'>SETTLE UP</div>\"\n        f\"<div style='font-size:18px;margin:4px 0'><b>{settle['balance_owes']} owes {settle['balance_owed']} {f(settle['balance'])}</b></div>\"\n        f\"<div style='color:#475467;font-size:14px'>Living costs only (housing, bills, groceries, kids, health, cars). This month: {settle['month_owed']} paid {f(settle['month_amount'])} more than their fair share. \"\n        + \" \u00b7 \".join(f\"{r['person']} paid {f(r['paid'])} of living costs (fair share {f(r['fair'])})\" for r in settle_rows)\n        + (f\". Paybacks counted: {f(abs(settle['settled']))}.\" if settle['settled'] else \".\") + \"</div></div>\")\ngoal_html = \"\"\nif goal:\n    w = max(1, min(100, goal[\"pct\"]))\n    pace = f\"At the last 12 months' pace (+{goal['growth_12m_pct']}%), about {goal['years_at_pace']} years to go.\" if goal[\"years_at_pace\"] else \"\"\n    goal_html = (f\"<div style='margin:0 0 16px'><div style='font-size:13px;color:#475467'>ROAD TO {f(goal['target'])} INVESTED</div>\"\n        f\"<div style='font-size:16px;margin:4px 0'><b>{f(goal['invested'])}</b> \u00b7 {goal['pct']}%</div>\"\n        f\"<div style='background:#eaecf0;border-radius:6px;height:12px;overflow:hidden'><div style='background:#1d4ed8;height:12px;width:{w}%'></div></div>\"\n        f\"<div style='color:#475467;font-size:13px;margin-top:4px'>{'+' if goal['change_12m']>=0 else '\u2212'}{f(abs(goal['change_12m']))} over 12 months. {pace}</div></div>\")\nemail = f\"\"\"<div style=\"font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#101828;max-width:620px;line-height:1.5\">\n<h2 style=\"margin:0 0 4px;font-size:20px\">{e(cfg.get(\"book_title\", \"Household monthly book\"))} \u2014 {mname}</h2>\n<p style=\"margin:0 0 16px;color:#475467\">Income {f(summary['income'])} \u00b7 Spending {f(summary['spend'])} \u00b7 Net {('+' if summary['net']>=0 else '\u2212')}{f(abs(summary['net']))} \u00b7 Net worth {f(summary['net_worth'])} ({('+' if summary['nw_change_month']>=0 else '\u2212')}{f(abs(summary['nw_change_month']))} this month, {('+' if summary['nw_change_year']>=0 else '\u2212')}{f(abs(summary['nw_change_year']))} over 12 months)</p>\n{settle_html}{goal_html}\n<h3 style=\"font-size:15px;margin:16px 0 6px\">Fair split for {mname}</h3>\n<p style=\"margin:0 0 8px;color:#475467\">Pro-rata on what each of you took home this month (pay, bonus, RSU vests, severance, unemployment) plus 401(k) with match: <b>{share_line}</b>.</p>\n<table style=\"border-collapse:collapse;width:100%;font-size:14px\"><tr style=\"color:#475467;text-align:left\"><th style=\"padding:6px 8px\">Bucket</th><th style=\"padding:6px 8px;text-align:right\">Spent</th>{''.join(f\"<th style='padding:6px 8px;text-align:right'>{p}</th>\" for p in names)}</tr>{rows_split}</table>\n<h3 style=\"font-size:15px;margin:20px 0 6px\">Flags</h3><ul style=\"padding-left:18px;margin:0\">{flag_html or '<li>Nothing unusual.</li>'}</ul>\n<h3 style=\"font-size:15px;margin:20px 0 6px\">Coming up (from last year)</h3><ul style=\"padding-left:18px;margin:0\">{spike_html or '<li>No spikes expected.</li>'}</ul>\n<p style=\"margin:24px 0 0\"><a href=\"{cfg['dashboard_url']}\" style=\"background:#1d4ed8;color:#fff;padding:10px 16px;border-radius:6px;text-decoration:none;display:inline-block\">Open the full report</a></p>\n<p style=\"margin:16px 0 0;color:#98a2b3;font-size:12px\">From Monarch data, generated {date.today().isoformat()}. RSU vests come from payslips because Monarch can't see them.</p></div>\"\"\"\nopen(os.path.join(d_in, \"email.html\"), \"w\").write(email)\nprint(json.dumps({\"summary\": summary, \"split\": split, \"flags\": [x[\"title\"] for x in flags], \"spikes\": len(spikes)}, indent=1))\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "config.example.json",
+   "value": "{\n \"book_title\": \"Household monthly book\",\n \"people\": {\n  \"Alex\": {\n   \"income_merchants\": [\n    \"Acme Corp\"\n   ]\n  },\n  \"Sam\": {\n   \"income_merchants\": [\n    \"Globex\"\n   ]\n  }\n },\n \"income_basis\": \"actual_month\",\n \"bonus_threshold_x_median\": 1.6,\n \"living\": [\n  \"Mortgage\",\n  \"Rent\",\n  \"Home Improvement\",\n  \"Garbage\",\n  \"Water\",\n  \"Gas & Electric\",\n  \"Internet & Cable\",\n  \"Phone\",\n  \"Cleaning\",\n  \"Groceries\",\n  \"Auto Payment\",\n  \"Gas\",\n  \"Auto Maintenance\",\n  \"Parking & Tolls\",\n  \"Public Transit\",\n  \"Insurance\",\n  \"Child Care\",\n  \"Child Activities\",\n  \"Children Clothing\",\n  \"Children clothing\",\n  \"Education\",\n  \"Student Loans\",\n  \"Medical\",\n  \"Dentist\",\n  \"Loan Repayment\",\n  \"Financial Fees\",\n  \"Taxes\",\n  \"Financial & Legal Services\"\n ],\n \"lifestyle\": [\n  \"Travel & Vacation\",\n  \"Restaurants & Bars\",\n  \"Takeout\",\n  \"Coffee Shops\",\n  \"Wine subscription \",\n  \"Shopping\",\n  \"Clothing\",\n  \"Furniture & Housewares\",\n  \"Electronics\",\n  \"Entertainment & Recreation\",\n  \"Personal\",\n  \"Fitness\",\n  \"Pets\",\n  \"Fun Money\",\n  \"Gifts\",\n  \"Charity\",\n  \"Family Support - Parents Travel\",\n  \"Taxi & Ride Shares\",\n  \"Cash & ATM\",\n  \"Miscellaneous\",\n  \"Uncategorized\",\n  \"Check\",\n  \"COSTCO\"\n ],\n \"fixed_bills\": [\n  \"Mortgage\",\n  \"Auto Payment\",\n  \"Student Loans\",\n  \"Insurance\"\n ],\n \"autodebit_bills\": [\n  \"Mortgage\"\n ],\n \"autodebit_payer\": {\n  \"Mortgage\": \"Alex\"\n },\n \"paused_bills\": {},\n \"payer_accounts\": {\n  \"Alex\": [\n   \"Checking (...1111)\"\n  ],\n  \"Sam\": [\n   \"Checking (...2222)\"\n  ]\n },\n \"deposit_accounts\": {\n  \"Alex\": [\n   \"Checking (...1111)\"\n  ],\n  \"Sam\": [\n   \"Checking (...2222)\",\n   \"Savings (...3333)\"\n  ]\n },\n \"card_payer\": {\n  \"Card A (...4444)\": \"Alex\",\n  \"Card B (...5555)\": \"Sam\"\n },\n \"person_names\": {\n  \"Alex\": [\n   \"Alex Example\"\n  ],\n  \"Sam\": [\n   \"Sam Example\"\n  ]\n },\n \"not_working\": [],\n \"not_working_since\": {},\n \"ended_employers\": {},\n \"unemployment\": {\n  \"Sam\": {\n   \"amount\": 1500,\n   \"merchant\": \"State Unemployment\"\n  }\n },\n \"lump_sums\": [],\n \"equity\": {\n  \"Alex\": {\n   \"vest_months\": [\n    2,\n    5,\n    8,\n    11\n   ],\n   \"vests\": {\n    \"2026-02\": 10000\n   }\n  }\n },\n \"retirement_contributions_annual\": {\n  \"Alex\": 30000,\n  \"Sam\": 25000\n },\n \"new_job_retirement_annual\": {},\n \"invest_goal\": 10000000,\n \"ledger_start\": \"2026-11\",\n \"email_to\": [\n  \"alex@example.com\",\n  \"sam@example.com\"\n ],\n \"dashboard_url\": \"https://example.com/your-dashboard\"\n}",
+   "type": "code",
+   "lang": "json"
+  },
+  {
+   "label": "Input",
+   "value": "Monarch Money: GetCashFlow (month x category, 24 months; month x income merchant, 12 months), GetNetWorthHistory"
+  }
+ ]
+}

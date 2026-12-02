@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-11-05",
+  "merchant": "Card A Payment",
+  "amount": -3100.0,
+  "category": "Credit Card Payment",
+  "account": "Checking (...1111)"
+ },
+ {
+  "date": "2026-11-06",
+  "merchant": "Card B Payment",
+  "amount": -2400.0,
+  "category": "Credit Card Payment",
+  "account": "Checking (...2222)"
+ },
+ {
+  "date": "2026-11-18",
+  "merchant": "Sam Example",
+  "amount": -400.0,
+  "category": "Transfer",
+  "account": "Checking (...1111)"
+ },
+ {
+  "date": "2026-11-20",
+  "merchant": "Brokerage",
+  "amount": -2000.0,
+  "category": "Transfer",
+  "account": "Checking (...1111)"
+ }
+]

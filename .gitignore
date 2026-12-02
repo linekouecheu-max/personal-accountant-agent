@@ -1,0 +1,20 @@
+# Allow-list: ignore EVERYTHING, then let through only files known to be safe.
+# Anything new (data, configs, exports) stays private unless it's added here on purpose.
+*
+!.gitignore
+!books.py
+!config.example.json
+!README.md
+!agent/
+!agent/AGENT.md
+!examples/
+!examples/**
+
+# Never commit, even if someone edits the list above:
+config.json
+ledger.json
+employment.json
+SKILL.md
+inputs/
+*.pdf
+*.csv

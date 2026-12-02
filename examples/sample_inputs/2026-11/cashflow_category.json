@@ -1,0 +1,3127 @@
+[
+ {
+  "entity_name": "Mortgage",
+  "month": "2024-11-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2024-11-01",
+  "amount": -1276.68
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2024-11-01",
+  "amount": -148.58
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2024-11-01",
+  "amount": -86.04
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2024-11-01",
+  "amount": -94.35
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2024-11-01",
+  "amount": -559.87
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2024-11-01",
+  "amount": -149.26
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2024-11-01",
+  "amount": -186.96
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2024-11-01",
+  "amount": -1605.95
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2024-11-01",
+  "amount": -230.62
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2024-11-01",
+  "amount": -145.02
+ },
+ {
+  "entity_name": "Education",
+  "month": "2024-11-01",
+  "amount": -156.99
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2024-11-01",
+  "amount": -715.82
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2024-11-01",
+  "amount": -577.36
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2024-11-01",
+  "amount": -174.51
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2024-11-01",
+  "amount": -48.71
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2024-11-01",
+  "amount": -430.81
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2024-11-01",
+  "amount": -1919.11
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2024-11-01",
+  "amount": -122.39
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2024-11-01",
+  "amount": -155.78
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2024-11-01",
+  "amount": -113.8
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2024-11-01",
+  "amount": -111.43
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2024-11-01",
+  "amount": -61.86
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2024-11-01",
+  "amount": -70.75
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2024-11-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2024-12-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2024-12-01",
+  "amount": -1252.73
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2024-12-01",
+  "amount": -147.98
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2024-12-01",
+  "amount": -64.71
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2024-12-01",
+  "amount": -108.51
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2024-12-01",
+  "amount": -636.93
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2024-12-01",
+  "amount": -134.46
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2024-12-01",
+  "amount": -249.79
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2024-12-01",
+  "amount": -1711.13
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2024-12-01",
+  "amount": -280.86
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2024-12-01",
+  "amount": -153.58
+ },
+ {
+  "entity_name": "Education",
+  "month": "2024-12-01",
+  "amount": -156.28
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2024-12-01",
+  "amount": -4501.82
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2024-12-01",
+  "amount": -511.79
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2024-12-01",
+  "amount": -163.53
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2024-12-01",
+  "amount": -57.83
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2024-12-01",
+  "amount": -453.54
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2024-12-01",
+  "amount": -312.83
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2024-12-01",
+  "amount": -97.66
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2024-12-01",
+  "amount": -134.98
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2024-12-01",
+  "amount": -137.66
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2024-12-01",
+  "amount": -98.95
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2024-12-01",
+  "amount": -69.76
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2024-12-01",
+  "amount": -62.23
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2024-12-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2025-01-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2025-01-01",
+  "amount": -1417.64
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2025-01-01",
+  "amount": -213.76
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2025-01-01",
+  "amount": -89.18
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2025-01-01",
+  "amount": -107.28
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2025-01-01",
+  "amount": -682.05
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2025-01-01",
+  "amount": -129.45
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2025-01-01",
+  "amount": -230.17
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2025-01-01",
+  "amount": -1805.71
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2025-01-01",
+  "amount": -247.8
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2025-01-01",
+  "amount": -149.17
+ },
+ {
+  "entity_name": "Education",
+  "month": "2025-01-01",
+  "amount": -153.92
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2025-01-01",
+  "amount": -975.7
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2025-01-01",
+  "amount": -679.37
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2025-01-01",
+  "amount": -155.48
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2025-01-01",
+  "amount": -71.26
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2025-01-01",
+  "amount": -453.44
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2025-01-01",
+  "amount": -329.29
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2025-01-01",
+  "amount": -2504.72
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2025-01-01",
+  "amount": -155.99
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2025-01-01",
+  "amount": -117.37
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2025-01-01",
+  "amount": -105.3
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2025-01-01",
+  "amount": -97.79
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2025-01-01",
+  "amount": -1959.22
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2025-01-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2025-02-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2025-02-01",
+  "amount": -1514.91
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2025-02-01",
+  "amount": -140.46
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2025-02-01",
+  "amount": -88.06
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2025-02-01",
+  "amount": -128.83
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2025-02-01",
+  "amount": -685.6
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2025-02-01",
+  "amount": -185.75
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2025-02-01",
+  "amount": -214.15
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2025-02-01",
+  "amount": -1508.63
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2025-02-01",
+  "amount": -325.3
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2025-02-01",
+  "amount": -114.19
+ },
+ {
+  "entity_name": "Education",
+  "month": "2025-02-01",
+  "amount": -3696.17
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2025-02-01",
+  "amount": -750.62
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2025-02-01",
+  "amount": -485.13
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2025-02-01",
+  "amount": -116.92
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2025-02-01",
+  "amount": -68.05
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2025-02-01",
+  "amount": -407.34
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2025-02-01",
+  "amount": -262.14
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2025-02-01",
+  "amount": -94.55
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2025-02-01",
+  "amount": -177.86
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2025-02-01",
+  "amount": -94.83
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2025-02-01",
+  "amount": -87.71
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2025-02-01",
+  "amount": -81.98
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2025-02-01",
+  "amount": -71.5
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2025-02-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2025-03-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2025-03-01",
+  "amount": -1623.5
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2025-03-01",
+  "amount": -212.76
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2025-03-01",
+  "amount": -71.14
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2025-03-01",
+  "amount": -114.92
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2025-03-01",
+  "amount": -511.16
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2025-03-01",
+  "amount": -190.74
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2025-03-01",
+  "amount": -294.93
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2025-03-01",
+  "amount": -1320.74
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2025-03-01",
+  "amount": -251.43
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2025-03-01",
+  "amount": -129.9
+ },
+ {
+  "entity_name": "Education",
+  "month": "2025-03-01",
+  "amount": -173.33
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2025-03-01",
+  "amount": -893.23
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2025-03-01",
+  "amount": -626.74
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2025-03-01",
+  "amount": -132.21
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2025-03-01",
+  "amount": -45.12
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2025-03-01",
+  "amount": -479.74
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2025-03-01",
+  "amount": -280.39
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2025-03-01",
+  "amount": -103.32
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2025-03-01",
+  "amount": -183.98
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2025-03-01",
+  "amount": -131.43
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2025-03-01",
+  "amount": -90.7
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2025-03-01",
+  "amount": -84.7
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2025-03-01",
+  "amount": -65.29
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2025-03-01",
+  "amount": 43600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2025-04-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2025-04-01",
+  "amount": -1087.8
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2025-04-01",
+  "amount": -215.96
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2025-04-01",
+  "amount": -91.2
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2025-04-01",
+  "amount": -142.47
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2025-04-01",
+  "amount": -631.92
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2025-04-01",
+  "amount": -151.39
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2025-04-01",
+  "amount": -227.88
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2025-04-01",
+  "amount": -1282.83
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2025-04-01",
+  "amount": -320.14
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2025-04-01",
+  "amount": -117.17
+ },
+ {
+  "entity_name": "Education",
+  "month": "2025-04-01",
+  "amount": -156.73
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2025-04-01",
+  "amount": -768.94
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2025-04-01",
+  "amount": -498.69
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2025-04-01",
+  "amount": -138.0
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2025-04-01",
+  "amount": -46.58
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2025-04-01",
+  "amount": -375.06
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2025-04-01",
+  "amount": -247.69
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2025-04-01",
+  "amount": -80.07
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2025-04-01",
+  "amount": -139.77
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2025-04-01",
+  "amount": -91.53
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2025-04-01",
+  "amount": -106.84
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2025-04-01",
+  "amount": -84.56
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2025-04-01",
+  "amount": -49.46
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2025-04-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2025-05-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2025-05-01",
+  "amount": -1226.58
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2025-05-01",
+  "amount": -166.27
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2025-05-01",
+  "amount": -74.57
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2025-05-01",
+  "amount": -97.37
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2025-05-01",
+  "amount": -645.96
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2025-05-01",
+  "amount": -199.45
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2025-05-01",
+  "amount": -235.92
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2025-05-01",
+  "amount": -1587.07
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2025-05-01",
+  "amount": -237.88
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2025-05-01",
+  "amount": -120.16
+ },
+ {
+  "entity_name": "Education",
+  "month": "2025-05-01",
+  "amount": -184.26
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2025-05-01",
+  "amount": -794.14
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2025-05-01",
+  "amount": -698.66
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2025-05-01",
+  "amount": -124.61
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2025-05-01",
+  "amount": -45.69
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2025-05-01",
+  "amount": -612.75
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2025-05-01",
+  "amount": -304.24
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2025-05-01",
+  "amount": -82.33
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2025-05-01",
+  "amount": -153.24
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2025-05-01",
+  "amount": -91.62
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2025-05-01",
+  "amount": -91.26
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2025-05-01",
+  "amount": -99.14
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2025-05-01",
+  "amount": -70.9
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2025-05-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2025-06-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2025-06-01",
+  "amount": -1537.34
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2025-06-01",
+  "amount": -158.5
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2025-06-01",
+  "amount": -74.67
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2025-06-01",
+  "amount": -100.02
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2025-06-01",
+  "amount": -624.78
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2025-06-01",
+  "amount": -162.61
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2025-06-01",
+  "amount": -273.49
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2025-06-01",
+  "amount": -1463.73
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2025-06-01",
+  "amount": -258.46
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2025-06-01",
+  "amount": -173.36
+ },
+ {
+  "entity_name": "Education",
+  "month": "2025-06-01",
+  "amount": -248.49
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2025-06-01",
+  "amount": -1058.68
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2025-06-01",
+  "amount": -691.82
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2025-06-01",
+  "amount": -173.87
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2025-06-01",
+  "amount": -67.2
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2025-06-01",
+  "amount": -431.68
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2025-06-01",
+  "amount": -302.65
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2025-06-01",
+  "amount": -92.78
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2025-06-01",
+  "amount": -114.67
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2025-06-01",
+  "amount": -91.68
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2025-06-01",
+  "amount": -80.07
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2025-06-01",
+  "amount": -70.37
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2025-06-01",
+  "amount": -65.78
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2025-06-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2025-07-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2025-07-01",
+  "amount": -1719.56
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2025-07-01",
+  "amount": -175.25
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2025-07-01",
+  "amount": -97.48
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2025-07-01",
+  "amount": -149.28
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2025-07-01",
+  "amount": -675.13
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2025-07-01",
+  "amount": -149.17
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2025-07-01",
+  "amount": -206.46
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2025-07-01",
+  "amount": -1381.48
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2025-07-01",
+  "amount": -254.51
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2025-07-01",
+  "amount": -127.83
+ },
+ {
+  "entity_name": "Education",
+  "month": "2025-07-01",
+  "amount": -212.41
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2025-07-01",
+  "amount": -1080.14
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2025-07-01",
+  "amount": -702.13
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2025-07-01",
+  "amount": -148.46
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2025-07-01",
+  "amount": -64.59
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2025-07-01",
+  "amount": -574.91
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2025-07-01",
+  "amount": -237.72
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2025-07-01",
+  "amount": -108.03
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2025-07-01",
+  "amount": -180.73
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2025-07-01",
+  "amount": -136.94
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2025-07-01",
+  "amount": -101.26
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2025-07-01",
+  "amount": -79.12
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2025-07-01",
+  "amount": -50.36
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2025-07-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2025-08-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2025-08-01",
+  "amount": -1602.39
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2025-08-01",
+  "amount": -164.93
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2025-08-01",
+  "amount": -92.03
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2025-08-01",
+  "amount": -148.3
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2025-08-01",
+  "amount": -521.36
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2025-08-01",
+  "amount": -152.11
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2025-08-01",
+  "amount": -293.62
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2025-08-01",
+  "amount": -1779.84
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2025-08-01",
+  "amount": -250.5
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2025-08-01",
+  "amount": -122.03
+ },
+ {
+  "entity_name": "Education",
+  "month": "2025-08-01",
+  "amount": -165.12
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2025-08-01",
+  "amount": -1082.18
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2025-08-01",
+  "amount": -691.95
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2025-08-01",
+  "amount": -123.46
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2025-08-01",
+  "amount": -69.8
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2025-08-01",
+  "amount": -620.08
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2025-08-01",
+  "amount": -323.59
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2025-08-01",
+  "amount": -92.52
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2025-08-01",
+  "amount": -153.65
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2025-08-01",
+  "amount": -97.86
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2025-08-01",
+  "amount": -68.14
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2025-08-01",
+  "amount": -98.84
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2025-08-01",
+  "amount": -64.49
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2025-08-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2025-09-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2025-09-01",
+  "amount": -1418.61
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2025-09-01",
+  "amount": -219.03
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2025-09-01",
+  "amount": -77.35
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2025-09-01",
+  "amount": -142.3
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2025-09-01",
+  "amount": -639.69
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2025-09-01",
+  "amount": -136.88
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2025-09-01",
+  "amount": -210.22
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2025-09-01",
+  "amount": -1434.37
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2025-09-01",
+  "amount": -261.08
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2025-09-01",
+  "amount": -156.48
+ },
+ {
+  "entity_name": "Education",
+  "month": "2025-09-01",
+  "amount": -175.94
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2025-09-01",
+  "amount": -863.56
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2025-09-01",
+  "amount": -489.32
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2025-09-01",
+  "amount": -180.75
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2025-09-01",
+  "amount": -55.61
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2025-09-01",
+  "amount": -489.54
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2025-09-01",
+  "amount": -312.5
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2025-09-01",
+  "amount": -120.21
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2025-09-01",
+  "amount": -144.05
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2025-09-01",
+  "amount": -145.06
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2025-09-01",
+  "amount": -90.07
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2025-09-01",
+  "amount": -81.27
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2025-09-01",
+  "amount": -60.71
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2025-09-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2025-10-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2025-10-01",
+  "amount": -1063.09
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2025-10-01",
+  "amount": -174.61
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2025-10-01",
+  "amount": -67.32
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2025-10-01",
+  "amount": -90.24
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2025-10-01",
+  "amount": -632.27
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2025-10-01",
+  "amount": -133.79
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2025-10-01",
+  "amount": -236.82
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2025-10-01",
+  "amount": -1780.15
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2025-10-01",
+  "amount": -308.47
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2025-10-01",
+  "amount": -136.95
+ },
+ {
+  "entity_name": "Education",
+  "month": "2025-10-01",
+  "amount": -201.83
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2025-10-01",
+  "amount": -924.95
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2025-10-01",
+  "amount": -685.28
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2025-10-01",
+  "amount": -120.46
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2025-10-01",
+  "amount": -61.81
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2025-10-01",
+  "amount": -437.12
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2025-10-01",
+  "amount": -266.54
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2025-10-01",
+  "amount": -113.61
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2025-10-01",
+  "amount": -150.58
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2025-10-01",
+  "amount": -123.7
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2025-10-01",
+  "amount": -101.7
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2025-10-01",
+  "amount": -96.5
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2025-10-01",
+  "amount": -58.3
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2025-10-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2025-11-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2025-11-01",
+  "amount": -1478.77
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2025-11-01",
+  "amount": -180.5
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2025-11-01",
+  "amount": -80.49
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2025-11-01",
+  "amount": -131.56
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2025-11-01",
+  "amount": -536.9
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2025-11-01",
+  "amount": -162.66
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2025-11-01",
+  "amount": -237.36
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2025-11-01",
+  "amount": -1953.2
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2025-11-01",
+  "amount": -329.88
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2025-11-01",
+  "amount": -178.24
+ },
+ {
+  "entity_name": "Education",
+  "month": "2025-11-01",
+  "amount": -244.22
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2025-11-01",
+  "amount": -791.82
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2025-11-01",
+  "amount": -617.85
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2025-11-01",
+  "amount": -183.25
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2025-11-01",
+  "amount": -70.2
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2025-11-01",
+  "amount": -409.28
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2025-11-01",
+  "amount": -1843.24
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2025-11-01",
+  "amount": -97.11
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2025-11-01",
+  "amount": -117.94
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2025-11-01",
+  "amount": -104.44
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2025-11-01",
+  "amount": -70.79
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2025-11-01",
+  "amount": -86.78
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2025-11-01",
+  "amount": -68.52
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2025-11-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2025-12-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2025-12-01",
+  "amount": -1677.92
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2025-12-01",
+  "amount": -148.9
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2025-12-01",
+  "amount": -88.64
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2025-12-01",
+  "amount": -129.62
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2025-12-01",
+  "amount": -451.82
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2025-12-01",
+  "amount": -190.63
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2025-12-01",
+  "amount": -296.11
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2025-12-01",
+  "amount": -1375.67
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2025-12-01",
+  "amount": -367.88
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2025-12-01",
+  "amount": -142.37
+ },
+ {
+  "entity_name": "Education",
+  "month": "2025-12-01",
+  "amount": -198.73
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2025-12-01",
+  "amount": -5256.57
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2025-12-01",
+  "amount": -909.65
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2025-12-01",
+  "amount": -161.99
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2025-12-01",
+  "amount": -75.33
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2025-12-01",
+  "amount": -655.07
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2025-12-01",
+  "amount": -358.63
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2025-12-01",
+  "amount": -110.22
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2025-12-01",
+  "amount": -177.31
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2025-12-01",
+  "amount": -173.33
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2025-12-01",
+  "amount": -88.89
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2025-12-01",
+  "amount": -106.81
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2025-12-01",
+  "amount": -58.21
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2025-12-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2026-01-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2026-01-01",
+  "amount": -1062.66
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2026-01-01",
+  "amount": -164.83
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2026-01-01",
+  "amount": -84.96
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2026-01-01",
+  "amount": -120.74
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2026-01-01",
+  "amount": -430.18
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2026-01-01",
+  "amount": -198.81
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2026-01-01",
+  "amount": -274.6
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2026-01-01",
+  "amount": -1977.36
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2026-01-01",
+  "amount": -240.72
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2026-01-01",
+  "amount": -132.42
+ },
+ {
+  "entity_name": "Education",
+  "month": "2026-01-01",
+  "amount": -153.96
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2026-01-01",
+  "amount": -1333.21
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2026-01-01",
+  "amount": -690.47
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2026-01-01",
+  "amount": -158.88
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2026-01-01",
+  "amount": -74.97
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2026-01-01",
+  "amount": -783.71
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2026-01-01",
+  "amount": -452.2
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2026-01-01",
+  "amount": -2514.31
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2026-01-01",
+  "amount": -160.81
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2026-01-01",
+  "amount": -188.7
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2026-01-01",
+  "amount": -121.13
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2026-01-01",
+  "amount": -114.42
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2026-01-01",
+  "amount": -1947.68
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2026-01-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2026-02-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2026-02-01",
+  "amount": -1090.27
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2026-02-01",
+  "amount": -196.94
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2026-02-01",
+  "amount": -77.01
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2026-02-01",
+  "amount": -94.34
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2026-02-01",
+  "amount": -670.55
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2026-02-01",
+  "amount": -170.76
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2026-02-01",
+  "amount": -276.2
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2026-02-01",
+  "amount": -1266.99
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2026-02-01",
+  "amount": -353.43
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2026-02-01",
+  "amount": -117.5
+ },
+ {
+  "entity_name": "Education",
+  "month": "2026-02-01",
+  "amount": -3736.28
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2026-02-01",
+  "amount": -1142.96
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2026-02-01",
+  "amount": -717.27
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2026-02-01",
+  "amount": -200.17
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2026-02-01",
+  "amount": -94.64
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2026-02-01",
+  "amount": -574.55
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2026-02-01",
+  "amount": -317.7
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2026-02-01",
+  "amount": -131.75
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2026-02-01",
+  "amount": -169.5
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2026-02-01",
+  "amount": -125.54
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2026-02-01",
+  "amount": -97.19
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2026-02-01",
+  "amount": -80.62
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2026-02-01",
+  "amount": -51.05
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2026-02-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2026-03-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2026-03-01",
+  "amount": -1268.39
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2026-03-01",
+  "amount": -162.45
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2026-03-01",
+  "amount": -90.38
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2026-03-01",
+  "amount": -107.4
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2026-03-01",
+  "amount": -550.02
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2026-03-01",
+  "amount": -134.23
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2026-03-01",
+  "amount": -221.64
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2026-03-01",
+  "amount": -1214.53
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2026-03-01",
+  "amount": -262.57
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2026-03-01",
+  "amount": -113.65
+ },
+ {
+  "entity_name": "Education",
+  "month": "2026-03-01",
+  "amount": -223.31
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2026-03-01",
+  "amount": -1199.86
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2026-03-01",
+  "amount": -658.89
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2026-03-01",
+  "amount": -192.54
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2026-03-01",
+  "amount": -94.95
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2026-03-01",
+  "amount": -522.04
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2026-03-01",
+  "amount": -452.19
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2026-03-01",
+  "amount": -125.59
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2026-03-01",
+  "amount": -194.51
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2026-03-01",
+  "amount": -182.1
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2026-03-01",
+  "amount": -110.75
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2026-03-01",
+  "amount": -104.35
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2026-03-01",
+  "amount": -65.63
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2026-03-01",
+  "amount": 43600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2026-04-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2026-04-01",
+  "amount": -1737.71
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2026-04-01",
+  "amount": -165.84
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2026-04-01",
+  "amount": -93.29
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2026-04-01",
+  "amount": -132.4
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2026-04-01",
+  "amount": -587.39
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2026-04-01",
+  "amount": -152.38
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2026-04-01",
+  "amount": -221.71
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2026-04-01",
+  "amount": -1243.51
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2026-04-01",
+  "amount": -244.47
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2026-04-01",
+  "amount": -117.8
+ },
+ {
+  "entity_name": "Education",
+  "month": "2026-04-01",
+  "amount": -224.09
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2026-04-01",
+  "amount": -1027.02
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2026-04-01",
+  "amount": -648.67
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2026-04-01",
+  "amount": -154.49
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2026-04-01",
+  "amount": -91.31
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2026-04-01",
+  "amount": -770.42
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2026-04-01",
+  "amount": -423.26
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2026-04-01",
+  "amount": -115.83
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2026-04-01",
+  "amount": -169.87
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2026-04-01",
+  "amount": -139.86
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2026-04-01",
+  "amount": -114.63
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2026-04-01",
+  "amount": -86.19
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2026-04-01",
+  "amount": -58.37
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2026-04-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2026-05-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2026-05-01",
+  "amount": -1234.27
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2026-05-01",
+  "amount": -221.56
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2026-05-01",
+  "amount": -98.9
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2026-05-01",
+  "amount": -122.82
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2026-05-01",
+  "amount": -479.72
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2026-05-01",
+  "amount": -197.25
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2026-05-01",
+  "amount": -217.15
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2026-05-01",
+  "amount": -1485.27
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2026-05-01",
+  "amount": -225.16
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2026-05-01",
+  "amount": -141.12
+ },
+ {
+  "entity_name": "Education",
+  "month": "2026-05-01",
+  "amount": -197.46
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2026-05-01",
+  "amount": -1171.62
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2026-05-01",
+  "amount": -663.38
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2026-05-01",
+  "amount": -195.46
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2026-05-01",
+  "amount": -58.69
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2026-05-01",
+  "amount": -573.35
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2026-05-01",
+  "amount": -310.0
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2026-05-01",
+  "amount": -123.47
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2026-05-01",
+  "amount": -150.31
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2026-05-01",
+  "amount": -118.75
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2026-05-01",
+  "amount": -105.55
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2026-05-01",
+  "amount": -90.11
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2026-05-01",
+  "amount": -62.57
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2026-05-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2026-06-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2026-06-01",
+  "amount": -1420.43
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2026-06-01",
+  "amount": -202.55
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2026-06-01",
+  "amount": -86.3
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2026-06-01",
+  "amount": -132.96
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2026-06-01",
+  "amount": -654.25
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2026-06-01",
+  "amount": -151.16
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2026-06-01",
+  "amount": -219.14
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2026-06-01",
+  "amount": -1987.78
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2026-06-01",
+  "amount": -247.42
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2026-06-01",
+  "amount": -166.81
+ },
+ {
+  "entity_name": "Education",
+  "month": "2026-06-01",
+  "amount": -214.32
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2026-06-01",
+  "amount": -903.12
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2026-06-01",
+  "amount": -910.76
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2026-06-01",
+  "amount": -233.21
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2026-06-01",
+  "amount": -82.97
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2026-06-01",
+  "amount": -726.0
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2026-06-01",
+  "amount": -450.88
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2026-06-01",
+  "amount": -106.55
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2026-06-01",
+  "amount": -197.32
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2026-06-01",
+  "amount": -156.34
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2026-06-01",
+  "amount": -136.59
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2026-06-01",
+  "amount": -119.84
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2026-06-01",
+  "amount": -69.79
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2026-06-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2026-07-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2026-07-01",
+  "amount": -1458.84
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2026-07-01",
+  "amount": -215.35
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2026-07-01",
+  "amount": -87.32
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2026-07-01",
+  "amount": -131.6
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2026-07-01",
+  "amount": -475.73
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2026-07-01",
+  "amount": -122.49
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2026-07-01",
+  "amount": -195.97
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2026-07-01",
+  "amount": -1488.57
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2026-07-01",
+  "amount": -240.74
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2026-07-01",
+  "amount": -175.19
+ },
+ {
+  "entity_name": "Education",
+  "month": "2026-07-01",
+  "amount": -205.85
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2026-07-01",
+  "amount": -1244.74
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2026-07-01",
+  "amount": -829.23
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2026-07-01",
+  "amount": -212.61
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2026-07-01",
+  "amount": -77.58
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2026-07-01",
+  "amount": -488.58
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2026-07-01",
+  "amount": -448.05
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2026-07-01",
+  "amount": -146.14
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2026-07-01",
+  "amount": -195.29
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2026-07-01",
+  "amount": -158.75
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2026-07-01",
+  "amount": -126.32
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2026-07-01",
+  "amount": -81.43
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2026-07-01",
+  "amount": -67.1
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2026-07-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2026-08-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2026-08-01",
+  "amount": -1226.54
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2026-08-01",
+  "amount": -141.7
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2026-08-01",
+  "amount": -70.62
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2026-08-01",
+  "amount": -133.76
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2026-08-01",
+  "amount": -468.93
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2026-08-01",
+  "amount": -179.19
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2026-08-01",
+  "amount": -297.09
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2026-08-01",
+  "amount": -1595.16
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2026-08-01",
+  "amount": -282.38
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2026-08-01",
+  "amount": -148.43
+ },
+ {
+  "entity_name": "Education",
+  "month": "2026-08-01",
+  "amount": -218.37
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2026-08-01",
+  "amount": -1326.18
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2026-08-01",
+  "amount": -825.62
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2026-08-01",
+  "amount": -208.92
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2026-08-01",
+  "amount": -61.52
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2026-08-01",
+  "amount": -535.41
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2026-08-01",
+  "amount": -342.02
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2026-08-01",
+  "amount": -145.81
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2026-08-01",
+  "amount": -175.93
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2026-08-01",
+  "amount": -161.29
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2026-08-01",
+  "amount": -88.48
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2026-08-01",
+  "amount": -81.15
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2026-08-01",
+  "amount": -53.06
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2026-08-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2026-09-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2026-09-01",
+  "amount": -1520.4
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2026-09-01",
+  "amount": -197.3
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2026-09-01",
+  "amount": -87.03
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2026-09-01",
+  "amount": -107.45
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2026-09-01",
+  "amount": -554.55
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2026-09-01",
+  "amount": -157.17
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2026-09-01",
+  "amount": -235.96
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2026-09-01",
+  "amount": -1294.8
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2026-09-01",
+  "amount": -359.05
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2026-09-01",
+  "amount": -127.44
+ },
+ {
+  "entity_name": "Education",
+  "month": "2026-09-01",
+  "amount": -247.81
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2026-09-01",
+  "amount": -1425.21
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2026-09-01",
+  "amount": -591.83
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2026-09-01",
+  "amount": -191.0
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2026-09-01",
+  "amount": -90.48
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2026-09-01",
+  "amount": -802.14
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2026-09-01",
+  "amount": -380.14
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2026-09-01",
+  "amount": -114.96
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2026-09-01",
+  "amount": -166.71
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2026-09-01",
+  "amount": -190.76
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2026-09-01",
+  "amount": -100.08
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2026-09-01",
+  "amount": -108.24
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2026-09-01",
+  "amount": -49.25
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2026-09-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2026-10-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2026-10-01",
+  "amount": -1416.85
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2026-10-01",
+  "amount": -220.75
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2026-10-01",
+  "amount": -65.3
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2026-10-01",
+  "amount": -139.21
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2026-10-01",
+  "amount": -552.4
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2026-10-01",
+  "amount": -190.95
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2026-10-01",
+  "amount": -264.4
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2026-10-01",
+  "amount": -1385.11
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2026-10-01",
+  "amount": -359.66
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2026-10-01",
+  "amount": -148.96
+ },
+ {
+  "entity_name": "Education",
+  "month": "2026-10-01",
+  "amount": -152.48
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2026-10-01",
+  "amount": -879.6
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2026-10-01",
+  "amount": -776.76
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2026-10-01",
+  "amount": -190.2
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2026-10-01",
+  "amount": -70.28
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2026-10-01",
+  "amount": -533.23
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2026-10-01",
+  "amount": -359.57
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2026-10-01",
+  "amount": -118.05
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2026-10-01",
+  "amount": -228.17
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2026-10-01",
+  "amount": -117.14
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2026-10-01",
+  "amount": -131.67
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2026-10-01",
+  "amount": -121.63
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2026-10-01",
+  "amount": -48.6
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2026-10-01",
+  "amount": 18600
+ },
+ {
+  "entity_name": "Mortgage",
+  "month": "2026-11-01",
+  "amount": -4200
+ },
+ {
+  "entity_name": "Groceries",
+  "month": "2026-11-01",
+  "amount": -1698.48
+ },
+ {
+  "entity_name": "Gas & Electric",
+  "month": "2026-11-01",
+  "amount": -199.17
+ },
+ {
+  "entity_name": "Internet & Cable",
+  "month": "2026-11-01",
+  "amount": -96.06
+ },
+ {
+  "entity_name": "Phone",
+  "month": "2026-11-01",
+  "amount": -107.39
+ },
+ {
+  "entity_name": "Auto Payment",
+  "month": "2026-11-01",
+  "amount": -514.86
+ },
+ {
+  "entity_name": "Gas",
+  "month": "2026-11-01",
+  "amount": -151.43
+ },
+ {
+  "entity_name": "Insurance",
+  "month": "2026-11-01",
+  "amount": -299.86
+ },
+ {
+  "entity_name": "Child Care",
+  "month": "2026-11-01",
+  "amount": -1671.34
+ },
+ {
+  "entity_name": "Child Activities",
+  "month": "2026-11-01",
+  "amount": -279.11
+ },
+ {
+  "entity_name": "Medical",
+  "month": "2026-11-01",
+  "amount": -144.6
+ },
+ {
+  "entity_name": "Education",
+  "month": "2026-11-01",
+  "amount": -177.52
+ },
+ {
+  "entity_name": "Travel & Vacation",
+  "month": "2026-11-01",
+  "amount": -905.74
+ },
+ {
+  "entity_name": "Restaurants & Bars",
+  "month": "2026-11-01",
+  "amount": -624.67
+ },
+ {
+  "entity_name": "Takeout",
+  "month": "2026-11-01",
+  "amount": -227.63
+ },
+ {
+  "entity_name": "Coffee Shops",
+  "month": "2026-11-01",
+  "amount": -69.64
+ },
+ {
+  "entity_name": "Shopping",
+  "month": "2026-11-01",
+  "amount": -791.57
+ },
+ {
+  "entity_name": "Clothing",
+  "month": "2026-11-01",
+  "amount": -1941.12
+ },
+ {
+  "entity_name": "Electronics",
+  "month": "2026-11-01",
+  "amount": -114.77
+ },
+ {
+  "entity_name": "Entertainment & Recreation",
+  "month": "2026-11-01",
+  "amount": -196.07
+ },
+ {
+  "entity_name": "Personal",
+  "month": "2026-11-01",
+  "amount": -131.81
+ },
+ {
+  "entity_name": "Fitness",
+  "month": "2026-11-01",
+  "amount": -109.59
+ },
+ {
+  "entity_name": "Gifts",
+  "month": "2026-11-01",
+  "amount": -127.72
+ },
+ {
+  "entity_name": "Auto Maintenance",
+  "month": "2026-11-01",
+  "amount": -71.53
+ },
+ {
+  "entity_name": "Paychecks",
+  "month": "2026-11-01",
+  "amount": 18600
+ }
+]

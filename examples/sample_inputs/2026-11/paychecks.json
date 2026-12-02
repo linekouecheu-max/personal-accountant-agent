@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-11-06",
+  "merchant": "Acme Corp",
+  "amount": 5500.0,
+  "category": "Paychecks",
+  "account": "Checking (...1111)"
+ },
+ {
+  "date": "2026-11-20",
+  "merchant": "Acme Corp",
+  "amount": 5500.0,
+  "category": "Paychecks",
+  "account": "Checking (...1111)"
+ },
+ {
+  "date": "2026-11-13",
+  "merchant": "Globex",
+  "amount": 3800.0,
+  "category": "Paychecks",
+  "account": "Checking (...2222)"
+ },
+ {
+  "date": "2026-11-27",
+  "merchant": "Globex",
+  "amount": 3800.0,
+  "category": "Paychecks",
+  "account": "Checking (...2222)"
+ }
+]

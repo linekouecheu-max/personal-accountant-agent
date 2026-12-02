@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2025-12-20",
+  "merchant": "Seaside Resort",
+  "amount": -3600,
+  "category": "Travel & Vacation"
+ },
+ {
+  "date": "2026-01-14",
+  "merchant": "Gadget Store",
+  "amount": -2300,
+  "category": "Electronics"
+ },
+ {
+  "date": "2026-01-22",
+  "merchant": "Corner Garage",
+  "amount": -1800,
+  "category": "Auto Maintenance"
+ },
+ {
+  "date": "2026-02-03",
+  "merchant": "Tutoring Center",
+  "amount": -3400,
+  "category": "Education"
+ }
+]

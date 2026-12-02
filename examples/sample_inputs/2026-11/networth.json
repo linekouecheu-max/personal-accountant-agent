@@ -1,0 +1,86 @@
+[
+ {
+  "date": "2025-11-01",
+  "net_worth": 1171408,
+  "assets_balance": 1874252,
+  "liabilities_balance": -702845
+ },
+ {
+  "date": "2025-12-01",
+  "net_worth": 1195353,
+  "assets_balance": 1912565,
+  "liabilities_balance": -717212
+ },
+ {
+  "date": "2026-01-01",
+  "net_worth": 1211952,
+  "assets_balance": 1939123,
+  "liabilities_balance": -727171
+ },
+ {
+  "date": "2026-02-01",
+  "net_worth": 1217879,
+  "assets_balance": 1948606,
+  "liabilities_balance": -730727
+ },
+ {
+  "date": "2026-03-01",
+  "net_worth": 1232634,
+  "assets_balance": 1972215,
+  "liabilities_balance": -739581
+ },
+ {
+  "date": "2026-04-01",
+  "net_worth": 1251864,
+  "assets_balance": 2002983,
+  "liabilities_balance": -751119
+ },
+ {
+  "date": "2026-05-01",
+  "net_worth": 1257975,
+  "assets_balance": 2012761,
+  "liabilities_balance": -754785
+ },
+ {
+  "date": "2026-06-01",
+  "net_worth": 1265890,
+  "assets_balance": 2025424,
+  "liabilities_balance": -759534
+ },
+ {
+  "date": "2026-07-01",
+  "net_worth": 1278784,
+  "assets_balance": 2046055,
+  "liabilities_balance": -767271
+ },
+ {
+  "date": "2026-08-01",
+  "net_worth": 1300911,
+  "assets_balance": 2081457,
+  "liabilities_balance": -780546
+ },
+ {
+  "date": "2026-09-01",
+  "net_worth": 1312207,
+  "assets_balance": 2099530,
+  "liabilities_balance": -787324
+ },
+ {
+  "date": "2026-10-01",
+  "net_worth": 1324561,
+  "assets_balance": 2119298,
+  "liabilities_balance": -794737
+ },
+ {
+  "date": "2026-11-01",
+  "net_worth": 1339262,
+  "assets_balance": 2142819,
+  "liabilities_balance": -803557
+ },
+ {
+  "date": "2026-11-30",
+  "net_worth": 1348516,
+  "assets_balance": 2157625,
+  "liabilities_balance": -809110
+ }
+]
